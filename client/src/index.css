@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-cinzel: 'Cinzel', serif;
+  --color-viking-950: #0a0c10;
+  --color-viking-900: #0f1219;
+  --color-viking-800: #1a1f2e;
+  --color-viking-700: #252d40;
+  --color-viking-600: #3a4560;
+  --color-viking-500: #5a6a8a;
+  --color-viking-400: #8a9ab8;
+  --color-viking-300: #b0bdd4;
+  --color-viking-200: #d0d8e8;
+  --color-gold-500: #c8a84e;
+  --color-gold-400: #d4ba6a;
+  --color-gold-300: #e0cc8a;
+  --color-ocean-700: #1a3a4a;
+  --color-ocean-600: #1e4d5e;
+  --color-ocean-500: #2a6a7a;
+  --color-blood-600: #8b2020;
+  --color-blood-500: #a83030;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-viking-950);
+  color: var(--color-viking-200);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--color-gold-500);
+  color: var(--color-viking-950);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-viking-950);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-viking-700);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-500);
+}
